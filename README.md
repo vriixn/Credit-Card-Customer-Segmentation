@@ -1,1 +1,2 @@
 # Credit-Card-Customer-Segmentation
+This project applies K-Means clustering to segment credit card customers based on their usage behavior. The dataset includes features such as balance, purchases, cash advance, payments, and credit limit. The project covers data cleaning, exploratory data analysis (EDA), feature scaling, clustering using K-Means, evaluation with the Elbow Method and Silhouette Score, and visualization using PCA. The goal is to identify different customer groups and understand customer behavior for better marketing strategies.
